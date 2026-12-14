@@ -1,6 +1,6 @@
 CFLAGS  ?= -O2 -Wall
 RUBY    ?= ruby
-MASM    := $(RUBY) --yjit tools/asm.rb
+MASM    := $(RUBY) tools/asm.rb
 
 ELVM_REPO   ?= https://github.com/shinh/ELVM
 ELVM_COMMIT ?= 020d1d8cfead001e9866947d7072021ad22886da
